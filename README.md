@@ -1,7 +1,7 @@
 <h1 align="center">Olá, eu sou o Caio 👋</h1>
 
 <p align="center">
-  <em>Estudante de Análise de Dados | Python · SQL · Power BI </em>
+  <em>Analista de Dados | SQL · Power BI · Python </em>
 </p>
 
 <p align="center">
