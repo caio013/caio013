@@ -1,77 +1,53 @@
 <h1 align="center">Olá, eu sou o Caio 👋</h1>
+<h3 align="center">Analista de Dados | SQL · Excel · Power BI · Python</h3>
 
 <p align="center">
-  <em>Analista de Dados | SQL · Power BI · Python </em>
-</p>
-
-<p align="center">
-  <a href="https://www.linkedin.com/in/caioviniciusqueiroz" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
-  </a>
-  <a href="mailto:caiovinicius96@yahoo.com">
-    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
-  </a>
+  <a href="https://linkedin.com/in/caioviniciusqueiroz"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"></a>
+  <a href="mailto:caiovinicius96@yahoo.com"><img src="https://img.shields.io/badge/Email-6001D2?style=for-the-badge&logo=yahoo&logoColor=white"></a>
 </p>
 
 ---
 
-### 👨‍💻 Sobre mim
+## 🧭 Sobre mim
 
-- 🎓 Graduando em **Sistemas da Informação**
-- 📊 Em transição para a área de **Análise de Dados**
-- 🐍 Estudando **Python** para análise e manipulação de dados com Pandas e NumPy
-- 🗄️ Desenvolvendo habilidades em **SQL** para consultas e modelagem de dados
-- 📈 Aprendendo a construir dashboards e relatórios com **Power BI**
-- 🧠 Curioso por natureza: adoro transformar dados brutos em insights acionáveis
-- 🌱 Atualmente aprofundando conhecimentos em **Estatística** e **Visualização de Dados**
+Analista de Dados e graduando em **Sistemas de Informação (Unisantos)**, com experiência em organização, conferência e rastreabilidade de dados operacionais.
 
----
+Trabalho com **extração, tratamento e visualização de dados** usando SQL, Python, Power BI e Excel, versionando tudo com Git/GitHub, para transformar bases brutas em dashboards e análises que ajudam a tomar decisões.
 
-### 🛠️ Tecnologias & Ferramentas
+Passei quase 3 anos no **comércio exterior (Satel Despachos)**. Lá montei controles em planilhas e conferi os dados de mais de **1.000 processos de exportação**, garantindo integridade documental, correção de divergências e cumprimento de prazos.
 
-**Dados & Análise**
-
-<p>
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white"/>
-  <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge&logo=python&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Seaborn-4C72B0?style=for-the-badge&logo=python&logoColor=white"/>
-</p>
-
-**Banco de Dados**
-
-<p>
-  <img src="https://img.shields.io/badge/MySQL-00000F?style=for-the-badge&logo=mysql&logoColor=white"/>
-</p>
-
-**BI & Visualização**
-
-<p>
-  <img src="https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black"/>
-  <img src="https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white"/>
-</p>
-
-**Outras Habilidades**
-
-<p>
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white"/>
-</p>
+📍 Disponível para trabalho presencial na Baixada Santista, híbrido (Baixada/São Paulo) ou remoto.
 
 ---
 
-### 📂 Projetos em Destaque
+## 🛠️ Ferramentas
 
-> Em construção — projetos de análise de dados chegando em breve!
+**Dados e BI**
+![SQL](https://img.shields.io/badge/SQL-336791?style=flat-square&logo=postgresql&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+![Excel](https://img.shields.io/badge/Excel-217346?style=flat-square&logo=microsoftexcel&logoColor=white)
+![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=flat-square&logo=powerbi&logoColor=black)
 
-| Projeto | Descrição | Tecnologias |
-|---------|-----------|-------------|
-| 🔜 Análise Exploratória de Vendas | EDA com Python em dataset real de e-commerce | Python, Pandas, Seaborn |
-| 🔜 Dashboard de Indicadores | Painel interativo com KPIs de negócio | Power BI, SQL |
-| 🔜 Limpeza e Tratamento de Dados | Pipeline de tratamento de dados sujos | Python, Pandas, NumPy |
+**Python**
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
+![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=flat-square)
+![Seaborn](https://img.shields.io/badge/Seaborn-4C72B0?style=flat-square)
+![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white)
+
+**Versionamento**
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
 
 ---
 
-### 💡 Frase que me inspira
+## 📊 Projetos
 
-> *"Sem dados, você é apenas mais uma pessoa com uma opinião."* — W. Edwards Deming
+| Projeto | Descrição | Stack |
+|---|---|---|
+| [**Análise de Exportações – Porto de Santos**](https://github.com/caio013/analise-exportacoes-santos) | Análise das exportações pelo Porto de Santos com dados oficiais do Comex Stat: produtos, destinos e evolução ao longo do tempo | SQL, Python, Jupyter |
+
+---
+
+<p align="center"><i>"Sem dados, você é apenas mais uma pessoa com uma opinião." — W. Edwards Deming</i></p>
